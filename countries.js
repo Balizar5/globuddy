@@ -213,6 +213,105 @@ Herbata|W Azerbejdżanie często podaje się herbatę w szklance armudu. Jej zw�
 }
 };
 
+Object.assign(countries, {
+fr: {
+  name:"Francja", flag:"🇫🇷", person:"Camille", role:"Francuzka z Lyonu", city:"Lyon", lang:"fr-FR",
+  intro:"Interesuję się filmem. Pokażę Ci Lyon, miasto między Rodanem a Saoną.",
+  dish:"Bretońska galette z jajkiem", menu:["Tartine z masłem i dżemem","Gryczana galette z jajkiem i sałatą","Ratatouille z pieczywem"],
+  sources:[["UNESCO — historyczne centrum Lyonu","https://whc.unesco.org/en/list/872/"],["UNESCO — Pont du Gard","https://whc.unesco.org/en/list/344/"],["France.fr — przewodnik po Francji","https://www.france.fr/"]],
+  words:"Bonjour|Merci|S’il vous plaît|Excusez-moi|Je m’appelle…|Combien ça coûte ?|Je voudrais de l’eau.|Où est la gare ?|Plus lentement, s’il vous plaît.|Je ne comprends pas.|Tu peux m’aider ?|Où sont les toilettes ?|J’aime la musique.|Enchantée de te rencontrer.|À bientôt !",
+  facts:`
+Lyon między rzekami|W Lyonie Saona wpada do Rodanu. Okolica ich połączenia nosi nazwę Confluence.|Do której rzeki wpada Saona w Lyonie?|Do Rodanu|Do Sekwany|Do Loary
+Wieża Eiffla|Wieżę Eiffla zbudowano na paryską wystawę światową w 1889 roku. Stoi po stronie Pola Marsowego, naprzeciwko ogrodów Trocadéro po drugiej stronie Sekwany.|W którym mieście stoi wieża Eiffla?|W Paryżu|W Lyonie|W Marsylii
+Przejścia w Lyonie|Traboules to przejścia przez budynki i dziedzińce, które łączą ulice. Znajdziesz je między innymi w historycznej dzielnicy Vieux Lyon.|Czym są traboules?|Przejściami między ulicami|Mostami kolejowymi|Fontannami
+Rewolucja francuska|Zdobycie Bastylii 14 lipca 1789 roku stało się jednym z symboli rewolucji francuskiej.|Który rok wiąże się ze zdobyciem Bastylii?|1789|1889|1914
+Bracia Lumière|Auguste i Louis Lumière byli związani z Lyonem i wczesnym kinem. Ich krótki film przedstawia robotników wychodzących z fabryki.|Z jaką dziedziną kojarzymy braci Lumière?|Z kinem|Z baletem|Z astronomią
+Mont-Saint-Michel|Zabudowania i opactwo Mont-Saint-Michel górują nad zatoką w Normandii, w której regularnie zmienia się poziom wody.|Co zmienia wygląd zatoki wokół Mont-Saint-Michel?|Pływy morskie|Lodowce|Gejzery
+Galette bretonne|Bretońska galette to wytrawny placek z mąki gryczanej. W popularnym wariancie w środku są jajko, szynka i ser.|Z jakiej mąki robi się tradycyjną galette bretońską?|Z gryczanej|Z ryżowej|Z kokosowej
+Pont du Gard|Pont du Gard jest rzymskim mostem akweduktowym. Stanowił fragment trasy doprowadzającej wodę do starożytnego Nîmes.|Co przenosił akwedukt?|Wodę|Pocztę|Pociągi
+Luwr|Paryski Luwr był rezydencją królewską, a dziś jest muzeum. Jego szklana piramida prowadzi do głównego wejścia.|Jaką funkcję ma dziś Luwr?|Muzeum|Stacji metra|Portu
+Mont Blanc|Mont Blanc wznosi się w Alpach. Chamonix we Francji leży u podnóża masywu.|W jakim paśmie leży Mont Blanc?|W Alpach|W Pirenejach|W Karpatach
+Simone Veil|Simone Veil została w 1979 roku przewodniczącą pierwszego Parlamentu Europejskiego wybranego w wyborach bezpośrednich.|Jakiej instytucji przewodniczyła?|Parlamentowi Europejskiemu|UNESCO|Międzynarodowemu Komitetowi Olimpijskiemu
+Rynek pod dachem|Halles to hale handlowe, w których można kupić żywność. W Lyonie jedna z takich hal nosi imię kucharza Paula Bocuse’a.|Co można kupić w halles?|Produkty spożywcze|Bilety lotnicze|Znaczki wyłącznie
+Ratatouille|Ratatouille to potrawa z południa Francji. Wśród jej składników znajdują się bakłażan, cukinia i pomidory.|Który składnik pasuje do ratatouille?|Bakłażan|Czekolada|Ryż
+Claude Monet|Monet był malarzem związanym z impresjonizmem. Malował lilie wodne w ogrodzie w Giverny.|Co przedstawiały jego obrazy z ogrodu w Giverny?|Lilie wodne|Górskie lodowce|Szarżujące konie
+Święto narodowe|Francuskie święto narodowe obchodzi się 14 lipca. Data wiąże się zarówno ze zdobyciem Bastylii, jak i ze Świętem Federacji z 1790 roku.|Którego dnia Francja obchodzi święto narodowe?|14 lipca|11 listopada|1 maja
+`
+},
+gr: {
+  name:"Grecja", flag:"🇬🇷", person:"Eleni", role:"Greczynka z Aten", city:"Ateny", lang:"el-GR",
+  intro:"Rysuję miasto w szkicowniku i chętnie pokażę Ci, jak dawne Ateny spotykają się z dzisiejszymi.",
+  dish:"Musaka z bakłażanem", menu:["Jogurt z miodem i orzechami","Musaka i sałatka","Spanakopita z fetą i szpinakiem"],
+  sources:[["UNESCO — Akropol ateński","https://whc.unesco.org/en/list/404/"],["UNESCO — Meteory","https://whc.unesco.org/en/list/455/"],["Visit Greece — przewodnik po Grecji","https://www.visitgreece.gr/"]],
+  words:"Καλημέρα|Ευχαριστώ|Παρακαλώ|Συγγνώμη|Με λένε…|Πόσο κοστίζει;|Θα ήθελα λίγο νερό.|Πού είναι ο σταθμός;|Πιο αργά, παρακαλώ.|Δεν καταλαβαίνω.|Μπορείς να με βοηθήσεις;|Πού είναι η τουαλέτα;|Μου αρέσει η μουσική.|Χάρηκα για τη γνωριμία.|Τα λέμε σύντομα!",
+  facts:`
+Ateny|Ateny są stolicą Grecji. Ich sąsiadem jest Pireus, port połączony z centrum transportem miejskim.|Które miasto jest stolicą Grecji?|Ateny|Saloniki|Patras
+Akropol|Akropol to wzgórze w Atenach, na którym stoi Partenon. W starożytności świątynię poświęcono Atenie.|Której bogini poświęcono Partenon?|Atenie|Afrodycie|Artemidzie
+Plaka|Plaka to dzielnica położona u stóp Akropolu. Spacer jej uliczkami pozwala przejść od współczesnych sklepików do stanowisk archeologicznych.|Pod jakim wzgórzem leży Plaka?|Pod Akropolem|Pod Olimpem|Pod Etną
+Igrzyska w Atenach|Pierwsze nowożytne igrzyska olimpijskie odbyły się w Atenach w 1896 roku. Część zawodów rozgrywano na Stadionie Panateńskim.|W którym roku odbyły się te igrzyska?|1896|1920|2004
+Arystoteles|Arystoteles zajmował się między innymi logiką, etyką i przyrodą. W Atenach założył szkołę zwaną Likejonem.|Kto założył Likejon w Atenach?|Arystoteles|Homer|Perykles
+Meteory|Klasztory Meteorów zbudowano na wysokich skalnych filarach. Z góry widać nizinne okolice Tesalii.|Na czym stoją klasztory Meteorów?|Na skałach|Na sztucznych wyspach|Na dachach kamienic
+Musaka|Najbardziej znana grecka wersja musaki układa warstwy bakłażana i mięsa pod sosem beszamelowym.|Które warzywo jest typowe dla musaki?|Bakłażan|Brokuł|Rzepa
+Delfy|W Delfach znajdowało się sanktuarium z wyrocznią Apollina. Przybywano do niej po odpowiedzi na pytania osobiste i dotyczące państw.|Z którym bogiem wiązała się wyrocznia w Delfach?|Z Apollinem|Z Posejdonem|Z Hermesem
+Biała Wieża|Biała Wieża stoi nad morzem w Salonikach. Jest jednym z najbardziej rozpoznawalnych zabytków miasta.|Gdzie stoi Biała Wieża?|W Salonikach|W Atenach|W Sparcie
+Olimp|Olimp to najwyższy masyw górski Grecji. W greckiej mitologii łączy się go z siedzibą bogów.|Z czym Olimp wiąże się w mitologii?|Z siedzibą bogów|Z narodzinami teatru|Z pałacem Minosa
+Maria Callas|Maria Callas była światowej sławy śpiewaczką operową. Urodziła się w Nowym Jorku w greckiej rodzinie i kształciła się również w Atenach.|Z jaką sztuką wiąże się Maria Callas?|Z operą|Z rzeźbą|Z fotografią
+Grecki alfabet|Grecki alfabet ma własne litery. Słowo „alfabet” pochodzi od nazw pierwszych dwóch z nich, alfa i beta.|Jak nazywa się druga litera alfabetu greckiego?|Beta|Delta|Omega
+Spanakopita|Spanakopita to grecki placek ze szpinakiem w cienkim cieście filo. Nadzienie często zawiera też fetę.|Co tworzy podstawę nadzienia spanakopity?|Szpinak|Soczewica|Jabłka
+Nikos Kazantzakis|Kazantzakis pochodził z Krety. Jego powieść Grek Zorba doczekała się znanej adaptacji filmowej.|Które dzieło napisał Kazantzakis?|Greka Zorbę|Odyseję|Makbeta
+Kreta|Kreta jest największą wyspą Grecji. Na wyspie, niedaleko Heraklionu, znajdują się pozostałości pałacu w Knossos.|Która grecka wyspa jest największa?|Kreta|Rodos|Santoryn
+`
+},
+ch: {
+  name:"Szwajcaria", flag:"🇨🇭", person:"Noah", role:"Szwajcar z Berna", city:"Berno", lang:"de-CH",
+  intro:"Lubię podróże koleją. Mieszkam w Bernie i użyję z Tobą standardowego niemieckiego, jednego z języków Szwajcarii.",
+  dish:"Fondue serowe z pieczywem", menu:["Birchermüesli z jabłkiem","Rösti z jajkiem i sałatą","Fondue serowe z pieczywem"],
+  sources:[["UNESCO — Stare Miasto w Bernie","https://whc.unesco.org/en/list/267/"],["UNESCO — Alpy Szwajcarskie Jungfrau-Aletsch","https://whc.unesco.org/en/list/1037/"],["Switzerland Tourism — przewodnik po kraju","https://www.myswitzerland.com/"]],
+  words:"Guten Morgen|Danke|Bitte|Entschuldigung|Ich heisse…|Wie viel kostet das?|Ich hätte gern Wasser.|Wo ist der Bahnhof?|Bitte langsamer.|Ich verstehe nicht.|Kannst du mir helfen?|Wo ist die Toilette?|Ich mag Musik.|Schön, dich kennenzulernen.|Bis bald!",
+  facts:`
+Berno nad Aare|Historyczne centrum Berna leży w zakolu rzeki Aare. Miasto pełni funkcję siedziby władz federalnych.|Która rzeka opływa Stare Miasto w Bernie?|Aare|Ren|Rodan
+Zytglogge|Zytglogge to zabytkowa wieża zegarowa w Bernie. Jej zegar astronomiczny pokazuje także informacje związane z kalendarzem.|Co mieści się w wieży Zytglogge?|Zegar astronomiczny|Most obrotowy|Stacja kolejowa
+Cztery języki|Języki narodowe Szwajcarii to niemiecki, francuski, włoski i retoromański. To, który język słyszysz na ulicy, zależy od regionu.|Który język jest jednym z czterech języków narodowych Szwajcarii?|Retoromański|Portugalski|Szwedzki
+Państwo federalne|Konstytucja z 1848 roku zapoczątkowała współczesne szwajcarskie państwo federalne. Kraj składa się z kantonów.|Jak nazywają się jednostki federalne Szwajcarii?|Kantony|Województwa|Hrabstwa
+Roger Federer|Roger Federer urodził się w Bazylei. Stał się znany na całym świecie dzięki sukcesom w turniejach tenisowych.|Jaki sport uprawiał Federer?|Tenis|Narciarstwo|Kolarstwo
+Chillon|Zamek Chillon stoi na skalistym brzegu Jeziora Genewskiego, niedaleko Montreux.|Nad którym jeziorem stoi Chillon?|Nad Jeziorem Genewskim|Nad Jeziorem Bodeńskim|Nad Jeziorem Como
+Fondue|Fondue serowe podaje się w garnku na środku stołu. Kawałki pieczywa nadziewa się na widelce i zanurza w roztopionym serze.|Co zanurza się w serowym fondue?|Kawałki pieczywa|Kostki lodu|Całe jabłka
+Most Kapliczny|Kapellbrücke w Lucernie jest krytym drewnianym mostem. Przecina rzekę Reuss przy miejscu, gdzie wypływa ona z jeziora.|W którym mieście znajduje się Kapellbrücke?|W Lucernie|W Genewie|W Bernie
+Genewa i Czerwony Krzyż|W Genewie powstał w XIX wieku komitet, z którego wywodzi się Międzynarodowy Komitet Czerwonego Krzyża.|Które miasto wiąże się z powstaniem komitetu?|Genewa|Lugano|Berno
+Aletsch|Lodowiec Aletsch znajduje się w Alpach Szwajcarskich. Otaczające go góry i lodowce tworzą obszar dziedzictwa UNESCO.|Czym jest Aletsch?|Lodowcem|Jeziorem|Rzeką
+Henri Dunant|Dunant był jednym z założycieli ruchu Czerwonego Krzyża. W 1901 roku otrzymał wspólnie z Frédérikiem Passym pierwszą Pokojową Nagrodę Nobla.|Jaką Nagrodę Nobla otrzymał Dunant?|Pokojową|Literacką|W dziedzinie fizyki
+Kolej w Alpach|Kolej Retycka prowadzi przez alpejskie przełęcze, wiadukty i tunele. Jej linie Albula i Bernina wpisano na listę UNESCO.|Jakim środkiem transportu poznasz trasę Bernina?|Pociągiem|Promem|Tramwajem wodnym
+Rösti|Rösti robi się z tartych ziemniaków usmażonych w formie placka. Można je podać samodzielnie lub jako dodatek.|Z czego robi się rösti?|Z ziemniaków|Z marchwi|Z gruszek
+Johanna Spyri|Szwajcarska pisarka Johanna Spyri stworzyła postać Heidi, dziewczynki mieszkającej przez część historii u dziadka w Alpach.|Jak ma na imię bohaterka Spyri?|Heidi|Matylda|Alicja
+Matterhorn|Matterhorn to szczyt na granicy Szwajcarii i Włoch. Po szwajcarskiej stronie u jego stóp leży Zermatt.|Przy granicy z jakim krajem leży Matterhorn?|Z Włochami|Z Hiszpanią|Z Monako
+`
+},
+mc: {
+  name:"Monako", flag:"🇲🇨", person:"Gabriel", role:"Monakijczyk z Monako", city:"Monako", lang:"fr-MC",
+  intro:"Najchętniej spaceruję po wzgórzu nad portem. Pokażę Ci, ile różnych miejsc mieści się w małym księstwie.",
+  dish:"Barbagiuan z botwiną i ricottą", menu:["Pieczywo, owoce i jogurt","Barbagiuan i sałatka","Socca z ciecierzycy i warzywa"],
+  sources:[["VisitMonaco — oficjalny przewodnik","https://www.visitmonaco.com/en"],["Muzeum Oceanograficzne w Monako","https://musee.oceano.org/"],["Pałac Książęcy w Monako","https://www.palais.mc/"]],
+  words:"Bonjour|Merci|S’il vous plaît|Pardon|Je m’appelle…|Combien ça coûte ?|Je voudrais de l’eau.|Où est la gare ?|Plus lentement, s’il vous plaît.|Je ne comprends pas.|Tu peux m’aider ?|Où sont les toilettes ?|J’aime la musique.|Enchanté de te rencontrer.|À bientôt !",
+  facts:`
+Małe księstwo|Monako leży nad Morzem Śródziemnym. Od strony lądu otacza je Francja.|Z którym państwem Monako graniczy lądem?|Z Francją|Z Włochami|Z Hiszpanią
+Skała Monako|Stare Miasto, Monaco-Ville, znajduje się na skalistym cyplu. Mieszkańcy często nazywają go Le Rocher, czyli Skała.|Jak nazywa się Stare Miasto na Skale?|Monaco-Ville|Monte-Carlo|Nicea
+Port Hercule|Port Hercule leży w naturalnym zagłębieniu wybrzeża. Z okolic portu dobrze widać wyżej położone Stare Miasto.|Czym jest Port Hercule?|Portem|Tunelem|Katedrą
+Grimaldi|Dynastia Grimaldich wiąże początki swoich rządów w Monako z zajęciem twierdzy na Skale w 1297 roku.|Który ród wiąże swoją historię z twierdzą Monako?|Grimaldi|Medyceusze|Jagiellonowie
+Grace Kelly|Grace Kelly była amerykańską aktorką, zdobywczynią Oscara. W 1956 roku poślubiła księcia Rainiera III i została księżną Monako.|Z czego Grace Kelly była znana przed ślubem?|Z aktorstwa|Z tenisa|Z badań polarnych
+Muzeum Oceanograficzne|Muzeum Oceanograficzne otwarto w 1910 roku z inicjatywy księcia Alberta I. Wznosi się na klifie nad morzem.|Jaki temat jest w centrum jego działalności?|Ocean i życie morskie|Lotnictwo|Kolejnictwo
+Barbagiuan|Barbagiuan to smażone ciasto z wytrawnym nadzieniem, często z liści boćwiny i sera. To przekąska kojarzona z księstwem.|Które nadzienie pasuje do barbagiuan?|Boćwina z serem|Czekolada z bananem|Ryż na mleku
+Pałac Książęcy|Pałac Książęcy stoi na Skale. Jego początki związane są z istniejącą tam dawniej twierdzą.|Na czym stoi Pałac Książęcy?|Na Skale Monako|Na sztucznej wyspie|W głębi Alp
+Monte-Carlo|Monte-Carlo to dzielnica Monako kojarzona z Place du Casino i bogato dekorowanymi budynkami z przełomu XIX i XX wieku.|Czym jest Monte-Carlo w odniesieniu do Monako?|Dzielnicą|Sąsiednim państwem|Wyspą
+Ogrody nad wodą|Ogrody Saint-Martin rozciągają się na Skale niedaleko Muzeum Oceanograficznego. Z ich ścieżek widać Morze Śródziemne.|Co widać z ogrodów Saint-Martin?|Morze Śródziemne|Ocean Atlantycki|Jezioro Genewskie
+Albert I|Albert I interesował się naukowym badaniem morza. Organizował wyprawy oceanograficzne, które poznawały między innymi organizmy z głębin.|Czego dotyczyły wyprawy Alberta I?|Badań morza|Lotów w kosmos|Badania pustyni
+Francuski w Monako|Francuski jest językiem urzędowym Monako. Tradycyjny język monakijski należy do liguryjskiej grupy językowej.|Jaki język jest urzędowy w Monako?|Francuski|Niemiecki|Grecki
+Socca|Socca to cienki placek z mąki z ciecierzycy, popularny w okolicy Nicei i Monako.|Z jakiej mąki robi się soccę?|Mąki z ciecierzycy|Mąki żytniej|Mąki gryczanej
+Rainier III|Książę Rainier III rządził od 1949 do 2005 roku. Za jego rządów część dzielnicy Fontvieille rozwinęła się na terenie odzyskanym z morza.|Która dzielnica rozwinęła się na terenie odzyskanym z morza?|Fontvieille|Plaka|Vieux Lyon
+Ulice i wyścig|Grand Prix Monako rozgrywa się na trasie poprowadzonej po zwykłych ulicach księstwa. Odcinek biegnie wzdłuż portu i przez tunel.|Po czym prowadzi trasa Grand Prix Monako?|Po ulicach księstwa|Po płytach lotniska|Po plaży
+`
+}
+});
+
 for (const country of Object.values(countries)) {
   country.words = country.words.split("|");
   country.facts = country.facts.trim().split("\n").map(line => {
