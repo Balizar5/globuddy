@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Aplikacja GLOBUDDY. Wybierz kraj i poznawaj kulturę, język i codzienność przez 30 dni.">
+<title>Aplikacja GLOBUDDY — Twój paszport</title>
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="passport.css">
+<script src="countries.js" defer></script><script src="passport.js" defer></script>
+</head>
+<body>
+<header class="wrap top">
+<a class="brand" href="index.html" aria-label="GLOBUDDY, strona główna"><img src="logo.png" alt="">GLOBUDDY<span>.</span></a>
+<nav aria-label="Menu"><a href="index.html">Strona główna</a><a href="index.html#wymiana">Wymiana</a></nav>
+</header>
+<main class="wrap passport">
+<section class="passport-intro" aria-labelledby="title">
+<div><p class="eyebrow"><span aria-hidden="true">✦</span> Aplikacja GLOBUDDY</p><h1 id="title">Twój paszport<span>.</span></h1><p>Wybierz kierunek i wciel się w fikcyjną postać. Od dnia rozpoczęcia co 24 godziny odblokuje się kolejna misja.</p></div>
+<div class="passport-stamp" aria-hidden="true">✦<br><strong>30</strong><br>DNI</div>
+</section>
+<p id="storage-warning" class="notice" role="status" hidden>Przeglądarka blokuje zapis postępu. Możesz korzystać z misji, ale postęp zniknie po zamknięciu strony.</p>
+<noscript><p class="notice">Włącz JavaScript, aby korzystać z paszportu.</p></noscript>
+<section id="picker" aria-labelledby="picker-title">
+<div class="section-title"><h2 id="picker-title" tabindex="-1">Wybierz kierunek</h2><p>Możesz wrócić do każdego rozpoczętego paszportu. Postęp zostaje w tej przeglądarce.</p></div>
+<div id="country-list" class="country-grid"></div>
+</section>
+<section id="passport-page" hidden aria-labelledby="route-title">
+<button id="back" class="outline" type="button">Wszystkie kierunki</button>
+<div class="route-header"><div><p id="route-label" class="eyebrow"></p><h2 id="route-title" tabindex="-1"></h2><p id="role"></p></div><div class="progress-label"><span id="progress-text"></span><progress id="progress" max="30" value="0" aria-label="Ukończone misje"></progress></div></div>
+<details class="food-card"><summary>Zobacz jadłospis i zdjęcie potrawy</summary><div id="food"></div></details>
+<div class="calendar-head"><div><h3>Misje na 30 dni</h3><p id="unlock-note" class="subtle"></p></div><button id="preview-toggle" type="button" class="outline" aria-pressed="false">Włącz tryb prezentacji</button></div>
+<p class="notice" id="preview-note" hidden>Tryb prezentacji otwiera wszystkie dni. Odpowiedzi w tym trybie nie zmieniają postępu.</p>
+<div id="calendar" class="calendar" aria-label="Wybór dnia"></div>
+<article id="mission" class="mission" aria-labelledby="mission-title"></article>
+<details id="sources" class="sources"><summary>Materiały do dalszego odkrywania</summary><ul id="source-list"></ul></details>
+</section>
+</main>
+<footer class="wrap footer"><a class="brand" href="index.html"><img src="logo.png" alt="">GLOBUDDY<span>.</span></a><p>Projekt konkursowy · Olimpiada Atlantii</p></footer>
+</body></html>
