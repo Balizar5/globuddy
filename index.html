@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GLOBUDDY — 30 dni w roli bohatera z innego kraju. Kultura, język i pomysły na szkolną wymianę.">
+<title>GLOBUDDY — Paszport kulturowy</title>
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="wrap top">
+<a class="brand" href="#" aria-label="GLOBUDDY, strona główna"><img src="logo.png" alt="">GLOBUDDY<span>.</span></a>
+<nav aria-label="Menu"><a href="#paszport">Paszport</a><a href="#wymiana">Wymiana</a></nav>
+<a class="button small top-cta" href="#paszport">Zobacz projekt</a>
+</header>
+<main>
+<section class="hero wrap" aria-labelledby="headline">
+<div class="intro">
+<p class="eyebrow"><span aria-hidden="true">✦</span> Olimpiada Atlantii</p>
+<h1 id="headline">Zamieszkaj<br>w innym kraju<span>.</span></h1>
+<p>GLOBUDDY to projekt dla młodzieży przed pierwszą wymianą szkolną. Poznaj pomysł na 30 dni w roli bohatera z innego kraju i przygotuj kartę dla klasy partnerskiej.</p>
+<a class="button" href="#paszport">Poznaj pomysł</a>
+</div>
+<div class="hero-art"><img class="main-logo" src="logo-main.jpg" alt="Logo GLOBUDDY — kolorowe postacie i samolot nad globem"><span class="stamp" aria-hidden="true">GLOBUDDY<br>✦ &nbsp; 30 DNI &nbsp; ✦</span></div>
+</section>
+<div class="ribbon"><div class="wrap ribbon-inner"><span>✦ &nbsp; 30 dni</span><span>✦ &nbsp; Kultura w praktyce</span><span>✦ &nbsp; Język w praktyce</span><span>✦ &nbsp; Wymiana szkolna</span></div></div>
+<section class="wrap section" id="paszport" aria-labelledby="passport-heading">
+<p class="eyebrow"><span aria-hidden="true">✦</span> Pomysł na aplikację</p>
+<h2 id="passport-heading">Paszport kulturowy</h2>
+<p class="lead">W planowanej aplikacji wybierzesz kraj i wcielisz się w fikcyjną postać. Przez 30 dni będziesz poznawać jej codzienność w krótkich misjach, od pierwszej rozmowy w szkole po zwyczaje przy wspólnym stole.</p>
+<div class="sample">
+<div class="sample-cover"><p class="eyebrow">Przykładowy dzień</p><p class="sample-flag" aria-hidden="true">🇪🇸</p><h3>Walencja,<br>Hiszpania</h3><p>Dzień z Lucíą na targu</p></div>
+<div class="sample-detail">
+<div><h3>Kultura</h3><p>Lucía rozgląda się za składnikami na paellę, danie ryżowe wywodzące się z regionu Walencji.</p></div>
+<div><h3>Język</h3><p><strong lang="es">¿Cuánto cuesta?</strong> — Ile to kosztuje?</p></div>
+<div><h3>Przykład pytania z quizu</h3><p>Jaki składnik jest podstawą paelli? Ryż, makaron czy chleb?</p></div>
+<p class="subtle"><a href="https://www.spain.info/es/descubrir-espana/datos-espana-gastronomia/">Źródło ciekawostki: Spain.info</a></p>
+</div>
+</div>
+</section>
+<section class="exchange" id="wymiana"><div class="wrap exchange-inner">
+<div><p class="eyebrow"><span aria-hidden="true">✦</span> Wymiana szkolna</p><h2>Zacznijcie od wspólnego tematu.</h2><p class="lead">Stwórzcie kartę wymiany dla klasy partnerskiej, którą już znacie. Dodajcie służbowy adres szkoły lub opiekuna, jeśli chcecie umożliwić odpowiedź.</p><div class="privacy"><strong>Prywatna karta</strong><p>Formularz działa na urządzeniu. Sami wybieracie, komu przekazać kartę.</p></div></div>
+<div class="form-card">
+<h3>Karta wymiany</h3>
+<form id="exchange-form">
+<div class="fields">
+<label>Język spotkania<select name="language" required><option value="">Wybierz język</option><option>Angielski</option><option>Hiszpański</option><option>Japoński</option><option>Polski</option></select></label>
+<label>Wspólny temat<select name="topic" required><option value="">Wybierz temat</option><option>Sztuka i kultura</option><option>Muzyka</option><option>Życie w szkole</option><option>Jedzenie i tradycje</option><option>Sport i hobby</option></select></label>
+</div>
+<label>Pomysł na pierwsze spotkanie<select name="idea"><option>Krótka rozmowa online</option><option>Wymiana nagranych pytań</option><option>Wspólny quiz</option><option>Wymiana prezentacji klasowych</option></select></label>
+<label>Służbowy e-mail szkoły lub opiekuna <span class="subtle">(opcjonalnie)</span><input type="email" name="email" maxlength="160" placeholder="np. wymiany@szkola.edu.pl" aria-describedby="email-hint"></label>
+<p class="subtle" id="email-hint">Pomiń prywatne adresy i dane uczniów.</p>
+<button class="button" type="submit">Utwórz kartę</button>
+</form>
+<div id="card-output" hidden>
+<label for="card-text">Gotowa karta do udostępnienia</label>
+<textarea id="card-text" rows="8" readonly></textarea>
+<div class="actions"><button type="button" class="outline" id="copy">Skopiuj kartę</button><button type="button" class="outline" id="download">Pobierz kartę</button></div>
+<p id="copy-status" role="status" class="subtle"></p>
+</div>
+</div>
+</div></section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#"><img src="logo.png" alt="">GLOBUDDY<span>.</span></a><p>Projekt konkursowy · Olimpiada Atlantii</p></footer>
+</body></html>
